@@ -1,0 +1,14 @@
+B:\njudd\CSharp\LeetCode\bin\Debug\net10.0\LeetCode.exe
+B:\njudd\CSharp\LeetCode\bin\Debug\net10.0\LeetCode.deps.json
+B:\njudd\CSharp\LeetCode\bin\Debug\net10.0\LeetCode.runtimeconfig.json
+B:\njudd\CSharp\LeetCode\bin\Debug\net10.0\LeetCode.dll
+B:\njudd\CSharp\LeetCode\bin\Debug\net10.0\LeetCode.pdb
+B:\njudd\CSharp\LeetCode\obj\Debug\net10.0\LeetCode.GeneratedMSBuildEditorConfig.editorconfig
+B:\njudd\CSharp\LeetCode\obj\Debug\net10.0\LeetCode.AssemblyInfoInputs.cache
+B:\njudd\CSharp\LeetCode\obj\Debug\net10.0\LeetCode.AssemblyInfo.cs
+B:\njudd\CSharp\LeetCode\obj\Debug\net10.0\LeetCode.csproj.CoreCompileInputs.cache
+B:\njudd\CSharp\LeetCode\obj\Debug\net10.0\LeetCode.dll
+B:\njudd\CSharp\LeetCode\obj\Debug\net10.0\refint\LeetCode.dll
+B:\njudd\CSharp\LeetCode\obj\Debug\net10.0\LeetCode.pdb
+B:\njudd\CSharp\LeetCode\obj\Debug\net10.0\LeetCode.genruntimeconfig.cache
+B:\njudd\CSharp\LeetCode\obj\Debug\net10.0\ref\LeetCode.dll
